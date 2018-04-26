@@ -42,3 +42,40 @@ Week two was mostly used to look over research on the various different language
 ### Week 3
 
 We decided on the project for definite at this stage, a chat app which would try and use the users battery life as a "variable". With everything decided on we went to work on the app by installing ionic and all the other technologies used. Week 4 is when the code started. 
+
+### Week 4 
+
+This is the week when the main coding was started. We discussed plans about incorporating a database for user login and after research we decided to use Firebase. By the end of the week we had a login page that allowed users to enter in there email and choose a password which would be shared to Firebase, the user would then use those credentials to login to the app.
+
+### Week 5 
+
+This week we added the ability for the user to recover there passwords with firebase. By clicking on the recover option they would be prompted to enter the email they used for there account and a password recovery email would be sent to them. Everything went fine. 
+
+### Week 6
+
+For week 6 we decided to actually start on getting the messenger function of the app working. This week was mostly dedicated to research of solutions on how to obtain this. We added a chat room page to our Ionic app for testing purposes. 
+
+### Week 7 
+
+After playing around with messenger code for awhile we had it "kinda" working. Messages would send to the chat room but it didn't exactly look pretty. User sign in and log off notifications were  filling the chat feed even though sometimes they shouldn't of been in there. As well as that, we also had the problem that all users chat messages would appear on the same side of the page which made it a bit harder to keep track of who was talking. 
+
+### Week 8 
+
+Added Android packages for testing purposes. Once they were added to the app we were able to actually test and see what it looks like on an actual android phone (IOS was not added as neither of us had IOS compatible devices.
+
+### Week 9 
+
+We were able to fix our chat app. We temporaily removed the user login notifications for the chat room as well as the time stamps and then fixed the output of messages so its easier to keep track of them 
+
+### Week 10 
+
+Re added in time stamps and user login notifications. We also added the ability for the user to select different rooms they can enter that represent different conversation topics. We unfortunately did not have the time to implement the user battery function like originally planed. 
+
+## Recommendations For Future Development
+
+* Try and implement the battery feature that was originally planned 
+* Add encryption for user names and passwords 
+
+
+
+

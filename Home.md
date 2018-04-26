@@ -1,1 +1,1 @@
-Welcome to the Year3_Project wiki!
+Welcome to the ChatApp wiki! Use the table on the opposite side for page navigation!
